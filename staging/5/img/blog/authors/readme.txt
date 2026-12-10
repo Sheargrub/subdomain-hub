@@ -1,1 +1,1 @@
-img/blog/authors/readme.txt
+../../img/blog/authors/readme.txt
