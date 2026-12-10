@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkciroh_docuhub=self.webpackChunkciroh_docuhub||[]).push([["77330"],{61904(e){e.exports=JSON.parse('{"blogBasePath":"/subdomain-hub/staging/main/release-notes","blogTitle":"CIROH Hub release notes!","authorsListPath":"/subdomain-hub/staging/main/release-notes/authors"}')}}]);
