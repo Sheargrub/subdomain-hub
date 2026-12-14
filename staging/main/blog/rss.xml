@@ -4,10 +4,87 @@
         <title>CIROH Hub Blog</title>
         <link>http://ciroh.org/subdomain-hub/staging/main/blog</link>
         <description>CIROH Hub Blog</description>
-        <lastBuildDate>Mon, 24 Aug 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 25 Nov 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Bridging Gaps in R2O: CIROH Hydroinformatics Featured in Journal of the American Water Resources Association]]></title>
+            <link>http://ciroh.org/subdomain-hub/staging/main/blog/jawra-r2o-gaps</link>
+            <guid>http://ciroh.org/subdomain-hub/staging/main/blog/jawra-r2o-gaps</guid>
+            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The U.S. National Water Model (NWM) produces streamflow forecasts for 2.7 million river reaches, generating roughly five terabytes of output daily. CIROH hydroinformatics researchers worked to make that data accessible and operationally available, and their efforts have now been highlighted in JAWRA.]]></description>
+            <content:encoded><![CDATA[<p>The U.S. National Water Model produces an overwhelming amount of data,
+with its coverage of 2.7 million river reaches producing about five
+terabytes of output daily. This data has the potential to be immensely
+useful to the hydrologic community, but to do so, researchers and
+operational stakeholders need to actually get access to that data.
+This is far easier said than done in practice. In addition to an avenue
+for retrieving and processing the data, would-be users need to be able
+to trust and assess the data, reproduce the process of creating or
+performing operations over the dataset, and have the knowledge to take
+full advantage of the available tools that fulfill these needs.</p>
+<figure style="text-align:center"><img class="dark-mode-white-bg" src="http://ciroh.org/subdomain-hub/staging/main/assets/images/figure1-f7d12752346f52474ce985592ea29c86.jpg" width="100%" alt="A bridge with multiple breaks is shown, crossing between buildings labeled &quot;hydrologic research&quot; and &quot;operational water management&quot;. The gaps are labeled as Access, Trust, Reproducibility, and Experise. A label spanning the broken bridge posits that hydroinformatics bridging is needed."><figcaption><em>Figure 1 from Ames et al.: "Bridging hydrologic research and operational water management. Four persistent gaps, Access, Trust, Reproducibility, and Expertise, hinder the translation of model predictions into actionable intelligence. Although these gaps present challenges, they are not impassable. This paper reviews how the CIROH community is systematically shrinking each gap, making the bridge even more readily traversable."</em></figcaption></figure>
+<p>CIROH researchers across the <a class="" href="http://ciroh.org/subdomain-hub/staging/main/working-groups/hydroinformatics">Hydroinformatics</a>,
+<a class="" href="http://ciroh.org/subdomain-hub/staging/main/working-groups/fim">FIM</a>, and <a class="" href="http://ciroh.org/subdomain-hub/staging/main/working-groups/community-resources">Community Resources</a>
+working groups have aimed to address these challenges through the development of improved
+architectures for data retrieval, evaluation tools, software organization,
+and accessibility. This November, these researchers published the
+consortium's efforts in the Journal of the American Water Resources Association.
+This publication validates the importance of this important work, as well
+as making these advances fully visible to the broader hydrologic community.</p>
+<p>The full paper is available here: "<a href="https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70161" target="_blank" rel="noopener noreferrer" class="">Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through
+Advances in Hydroinformatics</a>".</p>
+<blockquote>
+<p>Ames, D. P., S. Cohen, P. J. Clemins, et al. 2026. “Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics.” <em>JAWRA Journal of the American Water Resources Association</em> 62, no. 6: e70161. <a href="https://doi.org/10.1111/1752-1688.70161" target="_blank" rel="noopener noreferrer" class="">https://doi.org/10.1111/1752-1688.70161</a>.</p>
+</blockquote>
+]]></content:encoded>
+            <category>Blog</category>
+            <category>CIROH</category>
+            <category>HydroShare</category>
+            <category>Cloud Services</category>
+            <category>R2OHC</category>
+            <category>CIROH Community Resources</category>
+        </item>
+        <item>
+            <title><![CDATA[CIROH 2026 Science Meeting: The Next Horizon — From Forecast to Impact]]></title>
+            <link>http://ciroh.org/subdomain-hub/staging/main/blog/ciroh-2026-science-meeting</link>
+            <guid>http://ciroh.org/subdomain-hub/staging/main/blog/ciroh-2026-science-meeting</guid>
+            <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[At the fifth annual CIROH Science Meeting under the theme The Next Horizon: From Forecast to Impact, researchers, NOAA and federal partners, students, industry, and nonprofit organizations gathered for four days of scientific exchange, collaboration, and discussions shaping the future of hydrologic research and operational water prediction.]]></description>
+            <content:encoded><![CDATA[<figure style="text-align:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-10-science-meeting/2026_CIROH_Science_Meeting_Panoramic.jpeg" alt="Group photo from the CIROH science meeting" style="max-width:100%"><figcaption><em>Group photo from the CIROH science meeting</em></figcaption></figure>
+<p>The fifth annual CIROH Science Meeting brought together more than 340 participants representing 53 affiliations at The University of Alabama in Tuscaloosa, September 14–17, 2026. Under the theme The Next Horizon: From Forecast to Impact, researchers, NOAA and federal partners, students, industry, and nonprofit organizations gathered for four days of scientific exchange, collaboration, and discussions shaping the future of hydrologic research and operational water prediction.</p>
+<p>Explore this year's <a href="https://alabama.box.com/s/xkydmv4jaxrl0m707grtkg1uafbacf3a" target="_blank" rel="noopener noreferrer" class="">presentations, agenda, and Zoom recordings.</a></p>
+<div class="carousel-root" tabindex="0"><div class="carousel carousel-slider" style="width:100%"><ul class="control-dots"><li class="dot selected" value="0" role="button" tabindex="0" aria-label="slide item 1"></li><li class="dot" value="1" role="button" tabindex="0" aria-label="slide item 2"></li><li class="dot" value="2" role="button" tabindex="0" aria-label="slide item 3"></li></ul><button type="button" aria-label="previous slide / item" class="control-arrow control-prev"></button><div class="slider-wrapper axis-horizontal"><ul class="slider animated" style="-webkit-transform:translate3d(-100%,0,0);-ms-transform:translate3d(-100%,0,0);-o-transform:translate3d(-100%,0,0);transform:translate3d(-100%,0,0);-webkit-transition-duration:350ms;-moz-transition-duration:350ms;-o-transition-duration:350ms;transition-duration:350ms;-ms-transition-duration:350ms"><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-10-science-meeting/CIROH_Annual_Science%20_Meeting_Save_the_Date_2027.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="CIROH Annual Science Meeting Save the Date 2027"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-10-science-meeting/Best_in_5_Award.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Best in 5 Award"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-10-science-meeting/Distinguished_Speaker_Fred_Ogden.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Distinguished Speaker Fred Ogden"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-10-science-meeting/CIROH_Annual_Science%20_Meeting_Save_the_Date_2027.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="CIROH Annual Science Meeting Save the Date 2027"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-10-science-meeting/Best_in_5_Award.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Best in 5 Award"></div></li></ul></div><button type="button" aria-label="next slide / item" class="control-arrow control-next"></button></div></div>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="meeting-highlights">Meeting Highlights<a href="http://ciroh.org/subdomain-hub/staging/main/blog/ciroh-2026-science-meeting#meeting-highlights" class="hash-link" aria-label="Direct link to Meeting Highlights" title="Direct link to Meeting Highlights" translate="no">​</a></h2>
+<p>The meeting featured <strong>86 presentations, 43 posters, two keynote speakers, and one distinguished lecture</strong>, with 20 sessions highlighting advances in hydrologic prediction, modeling, hydroinformatics, decision support, and research-to-operations.</p>
+<p>Highlights included:</p>
+<ul>
+<li class="">
+<p><strong>Keynotes</strong>: Captain Ross Parkinson shared operational lessons from Hurricane Helene, while Martyn Clark explored the future of probabilistic hydrologic prediction.</p>
+</li>
+<li class="">
+<p><strong>Distinguished Lecture</strong>: NOAA's Fred Ogden discussed advancing water prediction through scalable standards and community science.</p>
+</li>
+<li class="">
+<p><strong>Technology Demonstrations</strong>: Live showcases highlighted innovative tools and applications supporting hydrologic research and operational decision-making.</p>
+</li>
+<li class="">
+<p><strong>R2O Recognition</strong>: Dr. Melissa A. Kenney received the 2026 Thomas Graziano Research-to-Operations Award for her collaborative leadership advancing user-centered decision support and NOAA Flood Inundation Mapping products.</p>
+</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="shaping-cirohs-next-five-years">Shaping CIROH's Next Five Years<a href="http://ciroh.org/subdomain-hub/staging/main/blog/ciroh-2026-science-meeting#shaping-cirohs-next-five-years" class="hash-link" aria-label="Direct link to Shaping CIROH's Next Five Years" title="Direct link to Shaping CIROH's Next Five Years" translate="no">​</a></h2>
+<p>Interactive discussions explored CIROH's future research priorities, including improving water prediction systems, advancing community water modeling, innovating hydroinformatics, and integrating social, economic, and behavioral sciences. These conversations identified emerging needs, encouraged interdisciplinary collaboration, and helped inform future research opportunities, including the FY27 White Paper Call.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="looking-ahead">Looking Ahead<a href="http://ciroh.org/subdomain-hub/staging/main/blog/ciroh-2026-science-meeting#looking-ahead" class="hash-link" aria-label="Direct link to Looking Ahead" title="Direct link to Looking Ahead" translate="no">​</a></h2>
+<p>The meeting strengthened partnerships across CIROH's research and operational communities, showcased scientific progress, and identified opportunities to translate innovation into improved water prediction and decision-support capabilities.</p>
+<p>Thank you to everyone who contributed to making the 2026 Science Meeting a success.</p>
+<p><strong>Here's to CIROH's next five years — from forecast to impact!</strong></p>]]></content:encoded>
+            <category>Blog</category>
+            <category>CIROH</category>
+            <category>Conference</category>
+            <category>Conferences</category>
+        </item>
         <item>
             <title><![CDATA[NextGen In A Box (NGIAB) and CIROH Cyberinfrastructure Power Flash Flood Research at the 2026 Summer Institute]]></title>
             <link>http://ciroh.org/subdomain-hub/staging/main/blog/summer-institute-flash-flood</link>
@@ -26,6 +103,7 @@ sub-hourly radar rainfall, precipitation uncertainty, and ensemble forecasting m
 NextGen Water Resources Modeling Framework. Seven weeks is not much, and the teams could not spend half
 of it compiling a modeling framework or downloading terabytes of radar data to laptops. Fortunately, they did
 not have to. The CIROH cyberinfrastructure team carried that load.</p>
+<!-- -->
 <figure style="text-align:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-08-summer-institute/dont-runoff-team.png" width="100%" alt="Team Don't Runoff! members Leo Lonzarich, Azizur Rahman, and Jessica Keiser."><figcaption><em>Team Don't Runoff! (left to right): Leo Lonzarich, Azizur Rahman, Jessica Keiser.</em></figcaption></figure>
 <figure style="text-align:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-08-summer-institute/flashcast-team.png" width="100%" alt="Team FlashCast members Alex Lastner, Danna Villarreal, and Bikas Gupta."><figcaption><em>Team FlashCast (left to right): Alex Lastner, Danna Villarreal, Bikas Gupta.</em></figcaption></figure>
 <figure style="text-align:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2026-08-summer-institute/post-processors-team.png" width="100%" alt="Team The Post-Processors members Mohammad Mosavat, Niloufar Soheili, Aldo Andres Tapia Araya, and Amirhossein Montazeri."><figcaption><em>Team The Post-Processors (left to right): Mohammad Mosavat, Niloufar Soheili, Aldo Andres Tapia Araya, Amirhossein Montazeri.</em></figcaption></figure>
@@ -1310,99 +1388,6 @@ By removing setup friction, researchers can focus on science rather than softwar
             <category>Hydrology</category>
             <category>Education</category>
             <category>Community Impact</category>
-        </item>
-        <item>
-            <title><![CDATA[CIROH Researchers Showcase Cutting-Edge Hydrologic Science at NHWC 2025]]></title>
-            <link>http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025</link>
-            <guid>http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025</guid>
-            <pubDate>Fri, 01 Aug 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[CIROH researchers showcased innovative work and leadership at the 15th Biennial National Hydrologic Warning Conference (NHWC 2025), presenting cutting-edge hydrologic forecasting tools and earning top recognition.]]></description>
-            <content:encoded><![CDATA[<p><img decoding="async" loading="lazy" alt="NHWC 2025 Banner at Tucson, Arizona" src="http://ciroh.org/subdomain-hub/staging/main/assets/images/team-2d5a6ca72cac67eb9feaeb97aef20dc1.JPG" width="5365" height="3419" class="img_ev3q"></p>
-<blockquote>
-<p><em>CIROH team at NHWC 2025 in Tucson, Arizona, standing by the event’s official banner.</em></p>
-</blockquote>
-<p>CIROH had a strong showing at the 15th Biennial National Hydrologic Warning Conference (NHWC 2025), with our researchers presenting innovative solutions and engaging with the broader hydrologic warning community. The conference brought together field personnel, innovators, engineers, hydrologists, forecasters, water resource managers, and emergency management officials from across the country to advance flood warning systems and address emerging challenges in evolving climate and drought management.</p>
-<!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="advancing-model-reliability-in-hydrologic-forecasting">Advancing Model Reliability in Hydrologic Forecasting<a href="http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025#advancing-model-reliability-in-hydrologic-forecasting" class="hash-link" aria-label="Direct link to Advancing Model Reliability in Hydrologic Forecasting" title="Direct link to Advancing Model Reliability in Hydrologic Forecasting" translate="no">​</a></h2>
-<p>During the NextGen presentation track, moderated by Dr. Steve Burian, CIROH researchers focused on improving evaluation techniques for hydrologic models—particularly in the context of the National Water Model (NWM).</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nws-nextgen-program">NWS NextGen Program<a href="http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025#nws-nextgen-program" class="hash-link" aria-label="Direct link to NWS NextGen Program" title="Direct link to NWS NextGen Program" translate="no">​</a></h2>
-<p><img decoding="async" loading="lazy" alt="Edwin Welles presenting on NextGen Operational Foundation" src="http://ciroh.org/subdomain-hub/staging/main/assets/images/edwin-21f1942f25afc6c83876533bf898543d.JPG" width="4032" height="3024" class="img_ev3q"></p>
-<blockquote>
-<p><em>Edwin Welles from Deltares USA presenting the NextGen framework.</em></p>
-</blockquote>
-<p><strong>Edwin Welles</strong> from Deltares USA kicked things off with insights into a groundbreaking initiative.
-The Office of Water Prediction, of the National Weather Service has undertaken an ambitious project to implement and apply a new framework for hydrological modeling: the
-The Next Genearation Water Resources Modeling Framework, or the NextGen framework, is designed to emphasize modularity, interoperability, and reproducibility, creating an environment where disparate modeling components can be freely combined to enhance modeling capabilities.
-These advantages offer critical support to the National Water Model, alongside other key initiatives such as national Flood Inundation Mapping research.
-The system is being implemented by Raytheon with subcontract support from Deltares USA. His presentation provided a summary of the project and envisioned outcomes.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="leading-the-nextgen-revolution">Leading the NextGen Revolution<a href="http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025#leading-the-nextgen-revolution" class="hash-link" aria-label="Direct link to Leading the NextGen Revolution" title="Direct link to Leading the NextGen Revolution" translate="no">​</a></h2>
-<p><img decoding="async" loading="lazy" alt="Arpita Patel presenting NGIAB" src="http://ciroh.org/subdomain-hub/staging/main/assets/images/arpita1-9a1e419967282204712df89b4d846879.JPG" width="4032" height="3024" class="img_ev3q"></p>
-<blockquote>
-<p><em>Arpita Patel presenting “Navigating the NextGen Ecosystem and NextGen In A Box (NGIAB).”</em></p>
-</blockquote>
-<p><strong>Arpita Patel</strong> followed with <em>“Navigating the NextGen Ecosystem and NextGen In A Box (NGIAB),”</em> a presentation focused on making the NextGen framework more accessible to researchers, forecasters, and water managers.
-This was achieved through the NextGen In A Box platform, which harnesses containerization and supportive tooling to make the NextGen framework accessible and easy to use.
-This work directly supports CIROH’s mission to democratize access to advanced hydrologic modeling capabilities and foster broader adoption of next-generation water prediction tools.</p>
-<p>🥉 Patel also demonstrated exceptional engagement throughout the conference. Her outstanding participation earned her an impressive <strong>#3 ranking on the NHWC 2025 conference leaderboard</strong> with 70,200 points.
-This demonstrated not only her technical expertise, but also her active involvement in conference activities and community engagement.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="rethinking-evaluation">Rethinking Evaluation<a href="http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025#rethinking-evaluation" class="hash-link" aria-label="Direct link to Rethinking Evaluation" title="Direct link to Rethinking Evaluation" translate="no">​</a></h2>
-<p><img decoding="async" loading="lazy" alt="Dr. Md Shahabul Alam presenting model evaluation methods" src="http://ciroh.org/subdomain-hub/staging/main/assets/images/shahab-e8e53d36f761568f5640a4f085e5c08e.jpg" width="5712" height="4284" class="img_ev3q"></p>
-<blockquote>
-<p><em>Dr. Md Shahabul Alam presenting different model evaluation methods.</em></p>
-</blockquote>
-<p>Dr. <strong>Md Shahabul Alam</strong> also delivered a compelling talk titled “Rethinking Model Reliability: A Dual Evaluation of NWM Using Time Series and Extreme Events” during the NextGen program track. His work focuses on advancing operational hydrology by developing more rigorous and resilient methods to evaluate the National Water Model across varying temporal scales and extreme event conditions—a crucial step in improving forecasting and decision-making under a changing climate.
-This work represents CIROH’s commitment to enhancing the reliability and accuracy of national-scale hydrologic prediction systems, directly supporting the operational forecasting community’s need for trustworthy model outputs during both routine conditions and extreme weather events.</p>
-<p>🥇 Dr. Alam earned also earned the <strong>#1 ranking on the NHWC 2025 conference leaderboard</strong>, maintaining a commanding lead of over 100,000 points throughout the week and finishing with a remarkable 194,700 points.
-His name quickly became a focal point of the conference. Each morning, attendees checked the Whova app with anticipation—only to see Shahab had once again pulled further ahead.
-His energetic participation and engaging presence made him a standout at the conference, combining technical depth with social and technological savvy.
-Dr. Alam not only demonstrated exceptional leadership and charisma at the NHWC 2025 conference, but also brought well-deserved visibility to CIROH and its ongoing mission.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="strengthening-community-connections">Strengthening Community Connections<a href="http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025#strengthening-community-connections" class="hash-link" aria-label="Direct link to Strengthening Community Connections" title="Direct link to Strengthening Community Connections" translate="no">​</a></h2>
-<p>The inclusion of these presentations within the NextGen presentation track highlights CIROH’s central role in advancing the NextGen Water Resources Modeling Framework. This alignment demonstrates our organization’s commitment to translating research innovations into operational capabilities that serve the broader water resources community.</p>
-<p>Following the presentations, many researchers expressed immediate interest in using NextGen In A Box for both their research applications and operational forecasting. The tool's modular design, ease of deployment, and compatibility with diverse datasets resonated strongly with attendees seeking flexible and scalable modeling solutions. Several participants noted its potential for accelerating innovation in hydrologic modeling and expressed intent to integrate it into their ongoing and future projects.</p>
-<p>The conference provided valuable opportunities for our researchers to connect with operational forecasters, emergency managers, and fellow scientists, fostering collaborations that will enhance the real-world impact of CIROH’s research initiatives. These interactions are essential for ensuring our scientific advances address the practical challenges faced by those responsible for flood warning and water resource management.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="looking-ahead">Looking Ahead<a href="http://ciroh.org/subdomain-hub/staging/main/blog/nhwc-2025#looking-ahead" class="hash-link" aria-label="Direct link to Looking Ahead" title="Direct link to Looking Ahead" translate="no">​</a></h2>
-<p>CIROH’s strong presence at NHWC 2025 underscores our dedication to bridging the gap between research and operations in hydrologic science. Our researchers’ contributions to model evaluation methodologies and NextGen ecosystem development represent key steps toward more reliable, accessible, and effective water prediction systems.</p>
-<p>As we continue to advance hydrologic science, conferences like NHWC 2025 provide essential platforms for sharing innovations, gathering feedback from the operational community, and building the collaborative relationships that drive progress in water resources management and flood warning systems.</p>
-<p>The success of our team at NHWC 2025 reflects CIROH’s growing impact in the hydrologic sciences community and our commitment to developing solutions that serve both scientific advancement and societal needs.</p>]]></content:encoded>
-            <category>Blog</category>
-            <category>NHWC</category>
-            <category>Conference Highlights</category>
-            <category>CIROH</category>
-            <category>Hydrologic Modeling</category>
-            <category>Forecasting</category>
-            <category>National Weather Service</category>
-            <category>NextGen</category>
-            <category>Deltares</category>
-            <category>Alabama</category>
-        </item>
-        <item>
-            <title><![CDATA[Tethys Summit 2025: Advancing Geoscience with Open-Source Web Apps]]></title>
-            <link>http://ciroh.org/subdomain-hub/staging/main/blog/tethys-summit-2025</link>
-            <guid>http://ciroh.org/subdomain-hub/staging/main/blog/tethys-summit-2025</guid>
-            <pubDate>Fri, 01 Aug 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Explore the workshop materials and our experience at Tethys Summit 2025.]]></description>
-            <content:encoded><![CDATA[<div class="carousel-root" tabindex="0"><div class="carousel carousel-slider" style="width:100%"><ul class="control-dots"><li class="dot selected" value="0" role="button" tabindex="0" aria-label="slide item 1"></li><li class="dot" value="1" role="button" tabindex="0" aria-label="slide item 2"></li><li class="dot" value="2" role="button" tabindex="0" aria-label="slide item 3"></li><li class="dot" value="3" role="button" tabindex="0" aria-label="slide item 4"></li><li class="dot" value="4" role="button" tabindex="0" aria-label="slide item 5"></li><li class="dot" value="5" role="button" tabindex="0" aria-label="slide item 6"></li></ul><button type="button" aria-label="previous slide / item" class="control-arrow control-prev"></button><div class="slider-wrapper axis-horizontal"><ul class="slider animated" style="-webkit-transform:translate3d(-100%,0,0);-ms-transform:translate3d(-100%,0,0);-o-transform:translate3d(-100%,0,0);transform:translate3d(-100%,0,0);-webkit-transition-duration:350ms;-moz-transition-duration:350ms;-o-transition-duration:350ms;transition-duration:350ms;-ms-transition-duration:350ms"><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-6.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Musicians at Tethys Summit 2025"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-7.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="A group photo from Tethys Summit 2025"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-2.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="A workshop at Tethys Summit 2025"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-3.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="A workshop at Tethys Summit 2025"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-4.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="A workshop at Tethys Summit 2025"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-5.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="A workshop at Tethys Summit 2025"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-6.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Musicians at Tethys Summit 2025"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/subdomain-hub/staging/main/img/blog/2025-08-tethys-summit/tethys-summit-7.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="A group photo from Tethys Summit 2025"></div></li></ul></div><button type="button" aria-label="next slide / item" class="control-arrow control-next"></button></div></div>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="my-experience-at-tethys-summit-2025">My Experience at Tethys Summit 2025<a href="http://ciroh.org/subdomain-hub/staging/main/blog/tethys-summit-2025#my-experience-at-tethys-summit-2025" class="hash-link" aria-label="Direct link to My Experience at Tethys Summit 2025" title="Direct link to My Experience at Tethys Summit 2025" translate="no">​</a></h2>
-<p>Earlier this month, I had the opportunity to attend Tethys Summit 2025 in Tampa, FL. It was a rewarding experience to learn about the Tethys Platform and how researchers, hydrologists, and geospatial scientists are applying it in their work. Through workshops and technical demonstrations, I gained insights into how this open-source Earth science platform is advancing environmental problem-solving.</p>
-<!-- -->
-<p>On Day 1, I participated in the <strong>Tethys Dash</strong> workshop led by Corey Krewson, where I learned to build a Tethys dashboard without writing any code. During the hands-on session, I was surprised by how easily I was able to build dashboards using a drag-and-drop interface, as much of the technical implementation was abstracted for simplicity. I also attended the <strong>Tethys Component Apps (ReactPy)</strong> workshop by Shawn Crawley. Unlike the no-code approach of the first session, this workshop focused on building a basic interactive Tethys web app in under 50 lines of Python code.</p>
-<p>On Day 2, I also took part in the <strong>Contributing to Tethys Core</strong> workshop led by Nathan Swain. This workshop outlined the steps for first-time contributors to get involved and submit pull requests to the Tethys Core repository. Aside from the workshops, I took part in Tethys App Competition where I presented the Tethys app I developed. It was a great learning experience to understand more about web app developments using Tethys. I ended up winning second place and got a bonsai tree LEGO set!</p>
-<p>Overall, it was a very engaging and informative summit. For anyone who missed the session, the workshop materials are available here: <a href="https://drive.google.com/drive/folders/18sSPsMkjSRtBZLAClEUV4AetKx9dPS6B" target="_blank" rel="noopener noreferrer" class=""><strong>Talks and Workshop Materials</strong></a></p>
-<p><em>— Manjila</em></p>
-<hr>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-is-tethys">What is Tethys?<a href="http://ciroh.org/subdomain-hub/staging/main/blog/tethys-summit-2025#what-is-tethys" class="hash-link" aria-label="Direct link to What is Tethys?" title="Direct link to What is Tethys?" translate="no">​</a></h2>
-<p><a href="https://www.tethysplatform.org/" target="_blank" rel="noopener noreferrer" class=""><strong>Tethys Platform</strong></a> is an open-source, Python-powered framework that lets geoscientists and developers turn complex environmental data and models into browser-based, interactive web GIS apps—without having to become web gurus. Built on <a href="https://www.djangoproject.com/" target="_blank" rel="noopener noreferrer" class="">Django</a>, it bundles a full spatial stack (<a href="https://postgis.net/" target="_blank" rel="noopener noreferrer" class="">PostGIS</a>, <a href="http://geoserver.org/" target="_blank" rel="noopener noreferrer" class="">GeoServer</a>, <a href="https://openlayers.org/" target="_blank" rel="noopener noreferrer" class="">OpenLayers</a>/<a href="https://cesium.com/" target="_blank" rel="noopener noreferrer" class="">Cesium</a>) plus handy "Gizmos" for maps, charts, and dashboards, and it integrates seamlessly with scientific libraries like NumPy, Pandas, Plotly, and Bokeh. A built-in job manager runs heavy climate or hydrologic models—locally or in the cloud—while APIs make it easy to pull data from THREDDS servers or PostGIS databases. The result is a low-barrier path to custom interfaces, 2D/3D visualizations, and scalable computing that's already powering water-resource tools, climate-scenario explorers, and disaster-monitoring apps worldwide. Backed by the <a href="https://www.tethysgeoscience.org/" target="_blank" rel="noopener noreferrer" class="">Tethys Geoscience Foundation</a>, the platform's active open-source community keeps it evolving to meet new Earth-science challenges.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="community-impact">Community Impact<a href="http://ciroh.org/subdomain-hub/staging/main/blog/tethys-summit-2025#community-impact" class="hash-link" aria-label="Direct link to Community Impact" title="Direct link to Community Impact" translate="no">​</a></h2>
-<p>Thanks to these capabilities, Tethys Platform is widely adopted in the geoscience community. Scientists around the world use it for a range of applications—water resource management, climate change analysis, natural disaster monitoring, environmental planning, and more. In each case, Tethys helps turn complex datasets and model outputs into accessible tools for decision-makers. As an open-source project under the <a href="https://www.tethysgeoscience.org/" target="_blank" rel="noopener noreferrer" class=""><strong>Tethys Geoscience Foundation</strong></a>, it benefits from an active user community that continually contributes improvements and new features. This collaborative growth ensures the platform keeps pace with emerging needs in Earth science, effectively lowering the barrier for geoscientists to share data and models as powerful web applications.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tethys-platform-resources">Tethys Platform Resources<a href="http://ciroh.org/subdomain-hub/staging/main/blog/tethys-summit-2025#tethys-platform-resources" class="hash-link" aria-label="Direct link to Tethys Platform Resources" title="Direct link to Tethys Platform Resources" translate="no">​</a></h2>
-<p>Tethys Platform offers several resources to help you get started, including comprehensive official documentation, step-by-step tutorials, and a live demo portal. <a href="https://docs.tethysplatform.org/" target="_blank" rel="noopener noreferrer" class="">The official documentation</a> covers everything from installation and "Hello World" examples to advanced topics and architecture (explaining how the Django backend and various services fit together). For hands-on learning, the <a href="https://docs.tethysplatform.org/en/stable/tutorials.html" target="_blank" rel="noopener noreferrer" class="">tutorials</a> guide you through setting up your first app, incorporating spatial data with built-in map layouts, connecting to GeoServer or THREDDS data servers, and even running cloud computations. And if you want to see Tethys in action without installing anything, the <a href="https://tethys.byu.edu/apps/" target="_blank" rel="noopener noreferrer" class=""><strong>Tethys Demo Portal</strong></a> showcases a gallery of live example apps, such as a Gizmo Showcase of interactive widgets and a Wildfire Visualizer that displays wildfire data on a map, giving you a clear idea of the platform's capabilities and inspiring ideas for your own geoscientific web applications.</p>
-<p>Each of these resources will help you dive deeper into the Tethys Platform. Whether you're looking to develop a water resources tool, a climate data viewer, or any geoscientific web application, the combination of documentation, tutorials, and live demos will support you on your journey with Tethys. <strong>Happy app building!</strong></p>
-<p><em>— Gio</em></p>]]></content:encoded>
-            <category>Blog</category>
-            <category>Conference</category>
-            <category>Tethys Platform</category>
-            <category>Geoscience</category>
-            <category>Open Source</category>
         </item>
     </channel>
 </rss>
