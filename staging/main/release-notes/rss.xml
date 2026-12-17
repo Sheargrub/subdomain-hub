@@ -4,10 +4,38 @@
         <title>CIROH Hub Blog</title>
         <link>http://ciroh.org/subdomain-hub/staging/main/release-notes</link>
         <description>CIROH Hub Blog</description>
-        <lastBuildDate>Thu, 29 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[12-15-2026 Release Notes]]></title>
+            <link>http://ciroh.org/subdomain-hub/staging/main/release-notes/v20261215</link>
+            <guid>http://ciroh.org/subdomain-hub/staging/main/release-notes/v20261215</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Minor CIROH Hub update for December!]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="blog-posts-and-news-updates">Blog posts and news updates<a href="http://ciroh.org/subdomain-hub/staging/main/release-notes/v20261215#blog-posts-and-news-updates" class="hash-link" aria-label="Direct link to Blog posts and news updates" title="Direct link to Blog posts and news updates" translate="no">​</a></h2>
+<ul>
+<li class="">New blog post: <a class="" href="http://ciroh.org/subdomain-hub/staging/main/blog/ciroh-2026-science-meeting">CIROH 2026 Science Meeting: The Next Horizon — From Forecast to Impact</a> (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/226" target="_blank" rel="noopener noreferrer" class="">#226</a>)</li>
+<li class="">New blog post: <a class="" href="http://ciroh.org/subdomain-hub/staging/main/blog/jawra-r2o-gaps">Bridging Gaps in R2O: CIROH Hydroinformatics Featured in Journal of the American Water Resources Association</a> (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/217" target="_blank" rel="noopener noreferrer" class="">#217</a>)</li>
+<li class="">New blog post: <a class="" href="http://ciroh.org/subdomain-hub/staging/main/blog/aws-reinvent-2026">AWS re<!-- -->:Invent<!-- --> 2026: Key Insights for Research Infrastructure</a> (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/223" target="_blank" rel="noopener noreferrer" class="">#223</a>)</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-content">New content<a href="http://ciroh.org/subdomain-hub/staging/main/release-notes/v20261215#new-content" class="hash-link" aria-label="Direct link to New content" title="Direct link to New content" translate="no">​</a></h2>
+<ul>
+<li class="">New documentation page for <a class="" href="http://ciroh.org/subdomain-hub/staging/main/docs/tethys-Portal">CIROH Tethys Portal</a> (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/218" target="_blank" rel="noopener noreferrer" class="">#218</a>)</li>
+<li class="">New documentation pages for <a href="http://localhost:3000/local/docs/products/community-fim/" target="_blank" rel="noopener noreferrer" class="">FIM Ecosystem</a> GUI clients (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/218" target="_blank" rel="noopener noreferrer" class="">#218</a>)</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bugfixes">Bugfixes<a href="http://ciroh.org/subdomain-hub/staging/main/release-notes/v20261215#bugfixes" class="hash-link" aria-label="Direct link to Bugfixes" title="Direct link to Bugfixes" translate="no">​</a></h2>
+<ul>
+<li class="">HydroShare log-ins now return to the page they originated from when complete (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/212" target="_blank" rel="noopener noreferrer" class="">#212</a>)</li>
+<li class="">Event presentations modal now once again shows presentation (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/214" target="_blank" rel="noopener noreferrer" class="">#214</a>)</li>
+<li class="">Many fixes to broken or outdated links (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/215" target="_blank" rel="noopener noreferrer" class="">#215</a>, <a href="https://github.com/CIROH-UA/ciroh_hub/pull/221" target="_blank" rel="noopener noreferrer" class="">#221</a>)</li>
+</ul>
+<!-- -->
+]]></content:encoded>
+            <category>Release Notes</category>
+            <category>CIROH Hub</category>
+        </item>
         <item>
             <title><![CDATA[10-29-2026 Release Notes]]></title>
             <link>http://ciroh.org/subdomain-hub/staging/main/release-notes/v20261029</link>
@@ -23,7 +51,11 @@
 <li class="">Research Portal pages that pull from HydroShare now support on-site resource editing (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/203" target="_blank" rel="noopener noreferrer" class="">#203</a>)</li>
 <li class="">Publications page now offers weekly and monthly mailing lists (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/204" target="_blank" rel="noopener noreferrer" class="">#204</a>)</li>
 <li class="">Added feedback button sitewide (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/204" target="_blank" rel="noopener noreferrer" class="">#204</a>)</li>
-<li class="">Extended reports now added to Working Groups page (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/207" target="_blank" rel="noopener noreferrer" class="">#207</a>, <a href="https://github.com/CIROH-UA/ciroh_hub/pull/209" target="_blank" rel="noopener noreferrer" class="">#209</a>)</li>
+<li class="">Extended reports now added to Working Groups page (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/207" target="_blank" rel="noopener noreferrer" class="">#207</a>, <a href="https://github.com/CIROH-UA/ciroh_hub/pull/209" target="_blank" rel="noopener noreferrer" class="">#209</a>)<!-- -->
+<ul>
+<li class=""><em>[Hotfix, 11/11]</em> Extended updates to WG reports (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/213" target="_blank" rel="noopener noreferrer" class="">#213</a>)</li>
+</ul>
+</li>
 <li class="">Added "CIROH Hub (Development)" to Documentation section (<a href="https://github.com/CIROH-UA/ciroh_hub/pull/190" target="_blank" rel="noopener noreferrer" class="">#190</a>)</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="updates">Updates<a href="http://ciroh.org/subdomain-hub/staging/main/release-notes/v20261029#updates" class="hash-link" aria-label="Direct link to Updates" title="Direct link to Updates" translate="no">​</a></h2>
@@ -430,35 +462,6 @@ As such, this and all prior release notes refer to DocuHub changes and are retai
 ]]></content:encoded>
             <category>Release Notes</category>
             <category>DocuHub</category>
-        </item>
-        <item>
-            <title><![CDATA[11-03-2025 Release Notes]]></title>
-            <link>http://ciroh.org/subdomain-hub/staging/main/release-notes/v20251103</link>
-            <guid>http://ciroh.org/subdomain-hub/staging/main/release-notes/v20251103</guid>
-            <pubDate>Mon, 03 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Major CIROH Hub update for November 2025!]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-content">New content<a href="http://ciroh.org/subdomain-hub/staging/main/release-notes/v20251103#new-content" class="hash-link" aria-label="Direct link to New content" title="Direct link to New content" translate="no">​</a></h2>
-<ul>
-<li class="">Infrastructure Access page redesigned with modern UI and navigation <a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/492" target="_blank" rel="noopener noreferrer" class="">#492</a></li>
-<li class="">NRDS product page reorganized to reflect the new directory structure (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/495" target="_blank" rel="noopener noreferrer" class="">#495</a>)</li>
-<li class="">Added product page for <code>rust-lstm</code> (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/502" target="_blank" rel="noopener noreferrer" class="">#502</a>)</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="blog-posts-and-news-updates">Blog posts and news updates<a href="http://ciroh.org/subdomain-hub/staging/main/release-notes/v20251103#blog-posts-and-news-updates" class="hash-link" aria-label="Direct link to Blog posts and news updates" title="Direct link to Blog posts and news updates" translate="no">​</a></h2>
-<ul>
-<li class="">Blog post: <a class="" href="http://ciroh.org/subdomain-hub/staging/main/blog/ciroh-psu-collab">"Building Bridges: CIROH–Penn State Collaboration Formalizes Differentiable Modeling for NRDS"</a> (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/500" target="_blank" rel="noopener noreferrer" class="">#500</a>)</li>
-<li class="">News update: October 2025 (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/494" target="_blank" rel="noopener noreferrer" class="">#494</a>)</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="updates">Updates<a href="http://ciroh.org/subdomain-hub/staging/main/release-notes/v20251103#updates" class="hash-link" aria-label="Direct link to Updates" title="Direct link to Updates" translate="no">​</a></h2>
-<ul>
-<li class="">Adjusted mentions of CIROH-2i2c JupyterHub site-wide for consistency (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/501" target="_blank" rel="noopener noreferrer" class="">#501</a>)</li>
-<li class="">Updated to Docusaurus 3.9.2 (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/483" target="_blank" rel="noopener noreferrer" class="">#483</a>, <a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/496" target="_blank" rel="noopener noreferrer" class="">#496</a>)</li>
-<li class="">Minor content adjustments to NWM BigQuery page (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/488" target="_blank" rel="noopener noreferrer" class="">#488</a>)</li>
-<li class="">Minor content adjustments to Services landing page (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/487" target="_blank" rel="noopener noreferrer" class="">#487</a>)</li>
-<li class="">Adjusted content of HydroShare documentation (<a href="https://github.com/CIROH-UA/ciroh-ua_website/pull/482" target="_blank" rel="noopener noreferrer" class="">#482</a>)</li>
-</ul>
-]]></content:encoded>
-            <category>Release Notes</category>
-            <category>CIROH Hub</category>
         </item>
     </channel>
 </rss>

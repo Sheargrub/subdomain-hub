@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkciroh_docuhub=self.webpackChunkciroh_docuhub||[]).push([["40148"],{420(e){e.exports=JSON.parse('{"metadata":{"permalink":"/subdomain-hub/staging/main/release-notes","page":1,"postsPerPage":35,"totalPages":1,"totalCount":35,"blogDescription":"A quick glance at what\'s new in CIROH Hub.","blogTitle":"CIROH Hub release notes!"}}')}}]);
